@@ -1,0 +1,13 @@
+# Example evidence shape only -- every value below is an illustrative
+# placeholder. This checker only ever handles booleans and enums;
+# never put a real key (or any secret) in a record like this.
+channel: cloud_browser        # example: user_device / cloud_browser /
+                              # remote_machine / automation / unknown
+show_once: true               # example: provider shows the key once
+user_present: true            # example: owner is present right now
+user_can_take_over: false     # example: owner can personally operate
+                              # and copy from this channel
+key_created: false            # example: false = pre-creation check
+copied: null                  # example: null = unknown
+saved_to_vault: null          # example: null = unknown
+still_on_display_page: null   # example: null = unknown
